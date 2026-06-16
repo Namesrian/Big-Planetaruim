@@ -1,0 +1,360 @@
+/* INFROMATION IN TOP NAVIGATION */
+
+.MilkywayContent {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -20%);
+    z-index: 10;
+    color: white;
+    text-align: left;
+}
+
+.MilkywayContent h1 {
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    transform: translate(-40%, -50%);
+    filter: drop-shadow(1px 2px 3px #000000);
+}
+
+.MilkywayContent p {
+    margin: 0;
+    padding: 20px;
+    font-size: 20px;
+    text-align: left;
+    transform: translate(-43%, -10%);
+    filter: drop-shadow(1px 2px 3px #000000);
+    }
+
+/* SHORT INFORMATION FOR PLANETS */
+
+/* SUN */
+        
+.SunContent {
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    transform: translate(-40%, 310%);
+    z-index: 10;
+    color: white;
+    text-align: center;
+}
+
+.SunContent h1 {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 50px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.SunContent p {
+    margin: 0;
+    padding: 20px;
+    text-align: right;
+    font-size: 20px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.SunContent a {
+    color: white;
+    font-size: 10px;
+}
+
+/* MOON */
+        
+.MoonContent {
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    transform: translate(-40%, 400%);
+    z-index: 10;
+    color: white;
+    text-align: center;
+}
+
+.MoonContent h1 {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 50px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.MoonContent p {
+    margin: 0;
+    padding: 20px;
+    text-align: left;
+    font-size: 20px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.MoonContent a {
+    color: white;
+    font-size: 10px;
+}
+
+/* MERCURY */
+        
+.MercuryContent {
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    transform: translate(-40%, 570%);
+    z-index: 10;
+    color: white;
+    text-align: center;
+}
+
+.MercuryContent h1 {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 50px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.MercuryContent p {
+    margin: 0;
+    padding: 20px;
+    text-align: right;
+    font-size: 20px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.MercuryContent a {
+    color: white;
+    font-size: 10px;
+}
+
+/* VENUS */
+        
+.VenusContent {
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    transform: translate(-40%, 690%);
+    z-index: 10;
+    color: white;
+    text-align: center;
+}
+
+.VenusContent h1 {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 50px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.VenusContent p {
+    margin: 0;
+    padding: 20px;
+    text-align: left;
+    font-size: 20px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.VenusContent a {
+    color: white;
+    font-size: 10px;
+}
+
+/* EARTH */
+        
+.EarthContent {
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    transform: translate(-40%, 720%);
+    z-index: 10;
+    color: white;
+    text-align: center;
+}
+
+.EarthContent h1 {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 50px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.EarthContent p {
+    margin: 0;
+    padding: 20px;
+    text-align: right;
+    font-size: 20px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.EarthContent a {
+    color: white;
+    font-size: 10px;
+}
+
+/* MARS */
+        
+.MarsContent {
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    transform: translate(-40%, 940%);
+    z-index: 10;
+    color: white;
+    text-align: center;
+}
+
+.MarsContent h1 {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 50px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.MarsContent p {
+    margin: 0;
+    padding: 20px;
+    text-align: left;
+    font-size: 20px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.MarsContent a {
+    color: white;
+    font-size: 10px;
+}
+
+/* JUPITER */
+        
+.JupiterContent {
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    transform: translate(-40%, 1090%);
+    z-index: 10;
+    color: white;
+    text-align: center;
+}
+
+.JupiterContent h1 {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 50px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.JupiterContent p {
+    margin: 0;
+    padding: 20px;
+    text-align: right;
+    font-size: 20px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.JupiterContent a {
+    color: white;
+    font-size: 10px;
+}
+
+/* SATURN */
+        
+.SaturnContent {
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    transform: translate(-10%, 1230%);
+    z-index: 10;
+    color: white;
+    text-align: center;
+}
+
+.SaturnContent h1 {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 50px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.SaturnContent p {
+    margin: 0;
+    padding: 20px;
+    text-align: left;
+    font-size: 20px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.SaturnContent a {
+    color: white;
+    font-size: 10px;
+}
+
+/* URANUS */
+        
+.UranusContent {
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    transform: translate(-40%, 1370%);
+    z-index: 10;
+    color: white;
+    text-align: center;
+}
+
+.UranusContent h1 {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 50px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.UranusContent p {
+    margin: 0;
+    padding: 20px;
+    text-align: right;
+    font-size: 20px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.UranusContent a {
+    color: white;
+    font-size: 10px;
+}
+
+/* NEPTUNE */
+        
+.NeptuneContent {
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    transform: translate(-40%, 1520%);
+    z-index: 10;
+    color: white;
+    text-align: center;
+}
+
+.NeptuneContent h1 {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 50px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.NeptuneContent p {
+    margin: 0;
+    padding: 20px;
+    text-align: left;
+    font-size: 20px;
+    filter: drop-shadow(1px 2px 3px #ffffff);
+}
+
+.NeptuneContent a {
+    color: white;
+    font-size: 10px;
+}
